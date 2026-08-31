@@ -10,7 +10,7 @@ Um site sofisticado para um restaurante, pensado para destacar o ambiente, o car
 
 ## 🚀 Acesse o projeto
 
-[🔗 Ver projeto](LINK)
+[🔗 Ver projeto]([LINK](https://danilocalaca.github.io/Restaurante-Brasa/))
 
 ## 📂 Estrutura
 
