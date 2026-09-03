@@ -15,7 +15,7 @@ Um site sofisticado para um restaurante, pensado para destacar o ambiente, o car
 ## 📂 Estrutura
 
 ```text
-portfolio-pessoal/
+Restaurante-Brasa/
 ├── index.html
 ├── style.css
 ├── script.js
